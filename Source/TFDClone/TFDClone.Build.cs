@@ -29,19 +29,20 @@ public class TFDClone : ModuleRules
 
 		PublicIncludePaths.AddRange(new string[] {
 			"TFDClone",
-			"TFDClone/Variant_Platforming",
-			"TFDClone/Variant_Platforming/Animation",
-			"TFDClone/Variant_Combat",
-			"TFDClone/Variant_Combat/AI",
-			"TFDClone/Variant_Combat/Animation",
-			"TFDClone/Variant_Combat/Gameplay",
-			"TFDClone/Variant_Combat/Interfaces",
-			"TFDClone/Variant_Combat/UI",
-			"TFDClone/Variant_SideScrolling",
-			"TFDClone/Variant_SideScrolling/AI",
-			"TFDClone/Variant_SideScrolling/Gameplay",
-			"TFDClone/Variant_SideScrolling/Interfaces",
-			"TFDClone/Variant_SideScrolling/UI"
+			// 템플릿 장르 예제 (참고용)
+			"TFDClone/Legacy/Variant_Platforming",
+			"TFDClone/Legacy/Variant_Platforming/Animation",
+			"TFDClone/Legacy/Variant_Combat",
+			"TFDClone/Legacy/Variant_Combat/AI",
+			"TFDClone/Legacy/Variant_Combat/Animation",
+			"TFDClone/Legacy/Variant_Combat/Gameplay",
+			"TFDClone/Legacy/Variant_Combat/Interfaces",
+			"TFDClone/Legacy/Variant_Combat/UI",
+			"TFDClone/Legacy/Variant_SideScrolling",
+			"TFDClone/Legacy/Variant_SideScrolling/AI",
+			"TFDClone/Legacy/Variant_SideScrolling/Gameplay",
+			"TFDClone/Legacy/Variant_SideScrolling/Interfaces",
+			"TFDClone/Legacy/Variant_SideScrolling/UI"
 		});
 
 		// Uncomment if you are using Slate UI
