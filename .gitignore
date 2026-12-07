@@ -1,0 +1,34 @@
+# ===== Unreal Engine 자동 생성 폴더 =====
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# ===== IDE 설정과 솔루션 파일 (각자 생성) =====
+.vs/
+.idea/
+.vscode/
+*.sln
+*.slnx
+*.suo
+*.user
+*.VC.db
+*.opendb
+.vsconfig
+
+# ===== 빌드 산출물 =====
+*.pdb
+*.dll
+*.exe
+*.lib
+*.ipch
+
+# ===== 개인 설정·OS 파일 =====
+Content/Developers/
+Content/Collections/
+*.tmp
+Thumbs.db
+.DS_Store
