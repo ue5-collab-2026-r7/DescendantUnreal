@@ -32,3 +32,8 @@ Content/Collections/
 *.tmp
 Thumbs.db
 .DS_Store
+
+# UVCS-managed project assets and workspace files
+/Content/
+/.plastic/
+/ignore.conf
